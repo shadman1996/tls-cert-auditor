@@ -1,0 +1,11 @@
+{
+  "hostname": "legacy.example.com",
+  "protocol": "TLSv1.1",
+  "cipher": "ECDHE-RSA-AES256-CBC-SHA",
+  "subject_cn": "legacy.example.com",
+  "issuer_cn": "legacy.example.com",
+  "sans": ["internal.example.org"],
+  "not_after": "2026-01-01T00:00:00Z",
+  "chain_length": 1,
+  "self_signed": true
+}
